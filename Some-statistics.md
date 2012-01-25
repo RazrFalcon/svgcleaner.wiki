@@ -12,8 +12,8 @@ Tests were conducted on three SVG packs:
   * Size before: 1100Mb
   * Size after SVG Cleaner 0.3: 650Mb
      * Processing time: 17min 40s
-  * Size after SVG Cleaner 0.2: ???Mb
-     * Processing time: ???
+  * Size after SVG Cleaner 0.2: 740Mb
+     * Processing time: 01h 45min 26s
   * Size after Scour: ???Mb
      * Processing time: ???
 3. Open Icon Library (4050 files)
