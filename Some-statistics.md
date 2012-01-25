@@ -1,5 +1,3 @@
-## Some statistics
-
 Tests were conducted on three SVG packs: 
 
 1. The Oxygen Icon Theme (4838 files)
