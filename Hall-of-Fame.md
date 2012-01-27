@@ -1,6 +1,6 @@
 List of best-cleaned SVG files:
 
-1. **Anonymous_Flag_of_Britain.svg** from Open Icon Library 
+1. **Anonymous_Flag_of_Britain.svg** from OpenClipart 
    * 462.8KiB -> 1.1KiB (0.24% from original)
 1. **distributions-pentubuntu.svg** from Open Icon Library 
    * 461.4KiB -> 1.3KiB (0.27% from original)
