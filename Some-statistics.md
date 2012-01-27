@@ -22,8 +22,8 @@ Tests were conducted on three SVG packs:
      * Processing time: 04min 48s
   * Size after SVG Cleaner 0.2: 98Mb
      * Processing time: 07min 53s
-  * Size after Scour: ???Mb
-     * Processing time: ???
+  * Size after Scour: 76Mb
+     * Processing time: 19m 19s
 
 
 *tested on Intel i5-2500k 4x3.3Gh*
