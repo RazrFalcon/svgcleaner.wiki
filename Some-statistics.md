@@ -7,7 +7,7 @@ Tests were conducted on three SVG packs:
   * Size after SVG Cleaner 0.2: 174Mb
      * Processing time: 43min 16s
   * Size after Scour: 180Mb
-     * Processing time: 01h 51s 057ms
+     * Processing time: 01h 00m 51s
 2. OpenClipArt (13419 files)
   * Size before: 1100Mb
   * Size after SVG Cleaner 0.3: 650Mb
