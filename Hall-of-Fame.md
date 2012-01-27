@@ -1,5 +1,7 @@
 List of best-cleaned SVG files:
 
+1. **Anonymous_Flag_of_Britain.svg** from Open Icon Library 
+   * 462.8KiB -> 1.1KiB (0.24% from original)
 1. **distributions-pentubuntu.svg** from Open Icon Library 
    * 461.4KiB -> 1.3KiB (0.27% from original)
 1. **tools-media-optical-copy.svgz** from Oxygen
@@ -18,5 +20,3 @@ List of best-cleaned SVG files:
    * 1378KiB -> 10.5KiB (0.76% from original)
 1. **show-menu.svgz** from Oxygen
    * 141.6KiB -> 932.0B (0.64% from original)
-1. **nvidia-settings.svg** from Open Icon Library
-   * 412KiB -> 3.5KiB (0.85% from original)
