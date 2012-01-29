@@ -1,3 +1,5 @@
+![123](http://dl.dropbox.com/u/16019144/svgcleaner.svg)
+
 Generally, SVG files produced by vector editors contain a lot of unused elements and attributes that just blow up their size, but not add quality.
 SVG Cleaner could help you to clean up your SVG files from unnecessary data. It works in batch mode and basically does two things:
 
@@ -10,4 +12,4 @@ The app has a lot of options for cleanup and optimization and provides multithre
 Usually, images cleaned by SVG Cleaner may be as small as 10-60% of the original sizes.
 Important! Internal image viewer in SVG Cleaner uses QtSvg for rendering SVG images. Since Qt supports only the static features of SVG 1.2 Tiny that imposes a number of restrictions on rendering of advanced features. For instance, elements such as clipPath, mask, filters etc. will not be rendered at all.
 
-We apologize in advance for any bugs. Please send bug reports to svgcleanerteam@gmail.com.
+We apologize in advance for any bugs. Please send bug reports to svgcleanerteam@gmail.com
