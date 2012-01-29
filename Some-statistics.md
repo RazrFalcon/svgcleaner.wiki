@@ -1,5 +1,7 @@
 Tests were conducted on three SVG packs: 
 
+<img src="http://chart.apis.google.com/chart?chxl=1:|Open+Icon+Library|OpenClipart|Oxygen&chxr=0,0,160&chxt=x,y&chbh=a&chs=600x220&cht=bhg&chco=4D89F9,C6D9FD,FFDC59&chds=0,160,0,160,0,105&chd=t:15,17,5|43,105,7|60,0,19&chdl=SVG+Cleaner+0.3|SVG+Cleaner+0.2|Scour&chtt=Processing+time+(in+minutes)" width="600" height="220" alt="Processing time (in minutes)" />
+
 1. The Oxygen Icon Theme (4838 files)
   * Size before: 330Mb
   * Size after SVG Cleaner 0.3: 154Mb
