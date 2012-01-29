@@ -1,4 +1,4 @@
-![123](http://dl.dropbox.com/u/16019144/svgcleaner.svg)
+![123](http://dl.dropbox.com/u/44739729/svgcleaner.svg)
 
 Generally, SVG files produced by vector editors contain a lot of unused elements and attributes that just blow up their size, but not add quality.
 SVG Cleaner could help you to clean up your SVG files from unnecessary data. It works in batch mode and basically does two things:
