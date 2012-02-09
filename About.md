@@ -1,4 +1,4 @@
-![SVG Cleaner Logo](https://github.com/RazrFalcon/SVGCleaner/blob/master/icons/svgcleaner.png)
+![SVG Cleaner Logo](https://github.com/RazrFalcon/SVGCleaner/raw/master/icons/svgcleaner.png)
 
 Generally, SVG files produced by vector editors contain a lot of unused elements and attributes that just blow up their size, but not add quality.
 SVG Cleaner could help you to clean up your SVG files from unnecessary data. It works in batch mode and basically does two things:
