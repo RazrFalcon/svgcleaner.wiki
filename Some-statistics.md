@@ -36,4 +36,4 @@ Tests were conducted on three SVG packs:
      * Processing time: 19m 19s
 
 
-*tested on Intel i5-2500k 4x3.3Gh*
+*tested on Intel i5-2500k 4x3.3GHz*
